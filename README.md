@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| Fast-SCNN | M01 perception.segmentation | supervised | from_scratch | pass | 0.706 mean over 8 seeds (range 0.687 - 0.725) |
+| Fast-SCNN | M01 perception.segmentation | supervised | from_scratch | pass | 0.706 mean over 10 seeds (range 0.687 - 0.725) |
 
 ## Method
 
@@ -28,6 +28,8 @@ Paper: Poudel, Liwicki & Cipolla, Fast-SCNN, BMVC 2019 (arXiv:1902.04502)
 | seg_fastscnn_s782 | 782 | pass | mIoU37_FL36Seg | 0.708 | 0.325 -> 0.083 | 0.57 | miou36_objects=0.700, peak_vram_gb=3.720, params=1159834 |
 | seg_fastscnn_s783 | 783 | pass | mIoU37_FL36Seg | 0.712 | 0.324 -> 0.082 | 0.57 | miou36_objects=0.704, peak_vram_gb=3.720, params=1159834 |
 | seg_fastscnn_s784 | 784 | pass | mIoU37_FL36Seg | 0.725 | 0.318 -> 0.082 | 0.57 | miou36_objects=0.718, peak_vram_gb=3.720, params=1159834 |
+| seg_fastscnn_s785 | 785 | pass | mIoU37_FL36Seg | 0.698 | 0.327 -> 0.082 | 0.57 | miou36_objects=0.690, peak_vram_gb=3.720, params=1159834 |
+| seg_fastscnn_s786 | 786 | pass | mIoU37_FL36Seg | 0.716 | 0.322 -> 0.082 | 0.57 | miou36_objects=0.708, peak_vram_gb=3.720, params=1159834 |
 
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
