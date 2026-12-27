@@ -1,0 +1,32 @@
+{
+  "model": "seg_fastscnn_s788",
+  "group": "SEG",
+  "stage": "S-train",
+  "metric": "mIoU37_FL36Seg",
+  "value": 0.6980044841766357,
+  "baseline": 0.025,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.1
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-27 03:21:06",
+  "extra": {
+    "params": 1159834,
+    "train_images": 4096,
+    "test_images": 1024,
+    "note": "",
+    "miou36_objects": 0.6897088289260864,
+    "iou_background": 0.9966483116149902,
+    "pixel_acc": 0.9871541857719421,
+    "train_min": 34.4,
+    "peak_vram_gb": 3.72,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.3307902596134227,
+  "last10_loss": 0.08121326313509296,
+  "steps": 15360,
+  "gpu_h": 0.574,
+  "end": "2026-12-27 03:55:33"
+}
